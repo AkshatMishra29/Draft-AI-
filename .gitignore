@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output
+dist/
+build/
+*.egg-info/
+.next/
+out/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test/Temp files
+*.pdf
+*.docx
+*.log
+backend/scratch_output.txt
+backend/direct_test.docx
+backend/direct_test.pdf
+frontend/dist/
